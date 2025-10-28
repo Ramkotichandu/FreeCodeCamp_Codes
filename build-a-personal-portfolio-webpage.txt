@@ -1,0 +1,53 @@
+** start of undefined **
+
+<html>
+<head>
+<style>
+ #navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #fff;
+}
+
+  @media (max-width: 200px) {
+  /* CSS styles for small portrait devices */
+}
+  </style>
+
+  </head>
+
+<body>
+  <header>
+  <navbar id="navbar" align="right">
+    
+      <a href="#welcome-section">About</a>
+    </navbar>
+    </header>
+<section id="welcome-section">
+<h1 align="center">Hello World<br>
+  I AM CHANDU<br>A<br>FRESHER
+</h1>
+  </section>
+  <section id="projects">
+    <h2><u>These are some of my Projects</u></h2>
+    <div class="project-tile">
+      <img src="file:///C:/Users/CHANDU/OneDrive/Desktop/Freecodecamp_projectcodes/build-a-tribute-page.html">
+      <a href="file:///C:/Users/CHANDU/OneDrive/Desktop/Freecodecamp_projectcodes/build-a-tribute-page.html"><br>Tribute Page</a>
+      </div>
+
+    </section>
+    <a href="www.github.com" id="profile-link" target="_blank"></a>
+
+  </body>
+  </html>
+
+** end of undefined **
+
+** start of undefined **
+
+
+
+** end of undefined **
+
